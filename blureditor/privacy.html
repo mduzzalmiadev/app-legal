@@ -62,49 +62,65 @@
   </nav>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Blur Photo | Blur Video · Last updated: October 17, 2026</p>
+  <p class="updated">Blur Photo | Blur Video · Last updated: December 25, 2026</p>
 
   <section class="summary" aria-labelledby="summary-title">
     <h2 id="summary-title">The short version</h2>
     <ul>
       <li>Your photos and videos are edited <strong>entirely on your device</strong>. We never upload, see or store them.</li>
-      <li>We don't ask you to create an account, and we don't collect your name or email address.</li>
+      <li>Face detection and matching happen <strong>only on your device</strong>. We never receive face data or share it with anyone. Saving a face is optional; see <a href="#face-data">Face data</a>.</li>
+      <li>We don't ask you to create an account, and we don't collect your name or email address, unless you email us.</li>
       <li>There are <strong>no ads and no analytics or tracking</strong> in the app.</li>
       <li>Subscriptions are handled by Apple and our subscription service, RevenueCat, using an anonymous ID.</li>
-      <li>If a video records where it was filmed, the export screen can show that place on an Apple map; the map is loaded from Apple.</li>
+      <li>If a photo or video records where it was taken, the app can show that place on an Apple map. The map and place name come from Apple.</li>
     </ul>
   </section>
 
-  <p>This Privacy Policy explains how Blur Photo | Blur Video (also shown in the app as Blur Editor; “the app”, “we”, “us”) handles information when you use the app on iPhone or iPad. By using the app, you agree to this policy. If you don't agree, please don't use the app.</p>
+  <p>This Privacy Policy explains how Blur Photo | Blur Video (also shown in the app as Blur Editor; “the app”, “we”, “us”) handles information when you use the app and its share extension on iPhone, iPad or Mac. By using the app, you agree to this policy. If you don't agree, please don't use the app.</p>
 
   <h2>1. Your photos and videos</h2>
   <p>The app is built to protect privacy, so your media stays with you:</p>
   <ul>
-    <li><strong>On-device processing.</strong> Blurring, pixelation, effects, filters, face detection, license plate and text detection, person (background) detection and object tracking all run on your device using Apple's built-in frameworks. Your photos and videos are never sent to us or to anyone else.</li>
-    <li><strong>Choosing media.</strong> Photos and videos are picked with Apple's system photo picker. The app only receives the items you select; it can't browse the rest of your library.</li>
+    <li><strong>On-device processing.</strong> Blurring, pixelation, effects, filters, face detection, license plate, text, QR code and barcode detection, document checks, person (background) detection, object tracking and speech recognition all run on your device using Apple's built-in frameworks. The app never sends your photos, videos or documents to us or to anyone else. They leave your device only if you share or save them somewhere yourself, or through your own device backups.</li>
+    <li><strong>Choosing media.</strong> Photos and videos are picked with Apple's system photo picker, and PDFs and other files with Apple's file picker. The app only receives the items you select; it can't browse the rest of your library.</li>
+    <li><strong>Camera.</strong> Camera Blur finds and covers faces live on your device. Photos and recordings you take with it are kept as temporary files on your device until you save or share them. The live camera preview shown when you first open the app is not recorded or saved.</li>
+    <li><strong>Share extension.</strong> If you share a photo to Blur Editor from another app, faces are found and covered on your device. The extension keeps no copy unless you save or copy the result.</li>
+    <li><strong>Audio Privacy.</strong> If you use this tool to find words to bleep, the sound of your video is turned into text by Apple's speech recognition on your device only. The audio and text are not sent to us or to Apple.</li>
     <li><strong>Saving.</strong> When you save an edit, the app asks for permission to <em>add</em> items to your Photos library. It saves a new copy; your original is never changed or deleted.</li>
     <li><strong>Projects.</strong> If you save a project, a private copy of the photo or video and your edits are stored in the app's own storage on your device so you can keep editing later. Deleting the project or the app removes them.</li>
-    <li><strong>Export files.</strong> Exported files are prepared in a temporary folder on your device. You can clear it at any time in Settings → Clear Cache.</li>
+    <li><strong>Temporary files.</strong> While you work, the app keeps temporary files on your device, such as copies of videos you open, camera recordings and exported files. Settings → Clear Cache removes exported photos and videos. Other temporary files are left for the system to remove, or are removed when you delete the app from your iPhone or iPad.</li>
     <li><strong>Hidden metadata.</strong> Exported photos don't include location or camera metadata. For videos, the export screen lists the hidden details stored in the file (such as where it was recorded, the device and the date), and the “Remove Hidden Metadata” option (on by default) strips them from the exported file. These details are read on your device and are never sent to us.</li>
   </ul>
 
-  <h3>The recording-location map</h3>
-  <p>If a video contains the place where it was recorded, the export screen shows that place on a map so you can see what you would be sharing. The map is provided by Apple Maps. To draw it, your device requests map images for that area from Apple, so Apple receives the approximate area shown, along with standard technical information such as your IP address. The video itself is never sent. Apple handles this under the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>. We don't receive or store the location. The map only appears for videos that contain a location.</p>
+  <h3>The location map and place name</h3>
+  <p>If a photo or video contains the place where it was taken, the Privacy Report, or the export screen for videos, shows that place on a map so you can see what you would be sharing. The map is provided by Apple Maps. To draw it, your device requests map images for that area from Apple. To show the name of the place in the Privacy Report, your device sends the coordinates stored in the file to Apple. Apple also receives standard technical information such as your IP address. The photo or video itself is never sent. Apple handles this under the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>. We don't receive or store the location. This only happens for photos and videos that contain a location.</p>
 
-  <h2>2. Permissions the app asks for</h2>
+  <h2 id="face-data">2. Face data</h2>
+  <p>The app uses face data only to find, follow and cover faces in the photos and videos you choose, and in the app's camera. We never receive it.</p>
+  <ul>
+    <li><strong>Face positions.</strong> The app uses Apple's Vision framework on your device to find where faces are in a picture. If you save a project, the positions of the areas you covered are stored with that project on your device.</li>
+    <li><strong>Following a face in a video.</strong> When you track a face, the app creates temporary numerical signatures of how that face looks, so it can find the same face again later in the video. They are kept in memory only and are discarded when tracking ends.</li>
+    <li><strong>Saved faces (optional).</strong> If you choose to save a face for “Except Me” or “Kid Shield”, the app stores a small cropped picture of the face, a numerical signature made from it, the name you type, and whether it is you or your child. The app compares this signature with faces in the photos and videos you open, only to decide which faces to cover. To do this, it makes temporary signatures of the faces in that photo or video, which are kept in memory only and discarded afterwards. A face is saved only when you pick it and tap Save. Save another person's face only if you have their permission, or if you are the child's parent or guardian.</li>
+    <li><strong>Storage.</strong> Saved faces are stored in the app's private storage on your device, in a file that is encrypted while the device is locked. We don't have a server that stores face data. If you back up your device with iCloud or a computer, the app's storage, including saved faces and projects, may be part of that backup. We can't access your backups.</li>
+    <li><strong>Sharing.</strong> We don't share or sell face data, and we don't send it to any third party, including RevenueCat. It is not used for advertising, tracking, analytics, training models, or identifying you to us or to anyone else.</li>
+    <li><strong>Retention and deletion.</strong> Saved faces stay on your device until you delete them or delete the app. To delete one, swipe left on it in the saved faces list, which appears when you set up “Except Me” or “Kid Shield”. Face positions in a project are removed when you delete the project. Deleting the app from your iPhone or iPad removes all face data it stored on that device. Copies in a device backup remain until that backup is replaced or deleted.</li>
+  </ul>
+
+  <h2>3. Permissions the app asks for</h2>
   <div class="table-wrap">
   <table>
     <thead><tr><th>Permission</th><th>Why</th></tr></thead>
     <tbody>
-      <tr><td>Camera</td><td>To take a photo or record a video to edit, only when you open the Camera tab.</td></tr>
+      <tr><td>Camera</td><td>To take photos and videos with Camera Blur, to scan an ID or card, or to try live face blur when you first open the app. Only used when you open one of these.</td></tr>
       <tr><td>Microphone</td><td>To record sound with videos you take in the app.</td></tr>
+      <tr><td>Speech Recognition</td><td>To find words you may want to bleep with Audio Privacy. It runs on your device only.</td></tr>
       <tr><td>Photos (add only)</td><td>To save your edited photos and videos to your library.</td></tr>
     </tbody>
   </table>
   </div>
-  <p>You can change these permissions at any time in the iOS Settings app. The app keeps working without them, except for the feature that needs them.</p>
+  <p>You can change these permissions at any time in the Settings app (System Settings on Mac). The app keeps working without them, except for the feature that needs them.</p>
 
-  <h2>3. Information we collect</h2>
+  <h2>4. Information we collect</h2>
   <h3>Subscription and purchase information</h3>
   <p>If you view plans or subscribe to Pro, payment is processed by Apple through your Apple Account. <strong>We never receive your payment card details.</strong></p>
   <p>To check whether you have an active subscription and to let you restore purchases, the app uses <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat</a>. RevenueCat processes:</p>
@@ -120,9 +136,10 @@
 
   <h3>What we don't collect</h3>
   <ul>
-    <li>No photos, videos, or anything you edit.</li>
-    <li>No account, name or contact information (unless you email us).</li>
-    <li>No location. A recording location stored in a video is read on your device and only sent to Apple Maps to draw the map described above.</li>
+    <li>No photos, videos, documents, audio, or anything you edit.</li>
+    <li>No face data. It stays on your device, or in backups you make, as described in section 2.</li>
+    <li>No account, name or contact information (unless you email us). A name you type for a saved face stays with that face on your device.</li>
+    <li>No location. A location stored in a photo or video is read on your device and only sent to Apple to show the map and place name described above.</li>
     <li>No advertising identifiers, and no tracking across other companies' apps or websites.</li>
     <li>No analytics or crash-reporting services from us.</li>
   </ul>
@@ -130,37 +147,39 @@
   <h3>Ratings</h3>
   <p>After some exports, the app may ask you to rate it using Apple's rating prompt or a link to the App Store. Ratings and reviews are handled by Apple under Apple's privacy policy.</p>
 
-  <h2>4. How information is shared</h2>
-  <p>We don't sell or rent personal information, and we don't share it for advertising. Information is shared only:</p>
+  <h2>5. How information is shared</h2>
+  <p>We don't sell or rent personal information, and we don't share it for advertising. We don't share face data with anyone. Other information is shared only:</p>
   <ul>
-    <li>with <strong>Apple</strong>, which processes payments and the App Store, and provides the map on the export screen as described above;</li>
+    <li>with <strong>Apple</strong>, which processes payments and the App Store, and provides the map and place name as described above;</li>
     <li>with <strong>RevenueCat</strong>, our subscription service provider, as described above;</li>
     <li>if required by law, or to protect the rights, safety and security of our users or others.</li>
   </ul>
 
-  <h2>5. Data retention</h2>
-  <p>Media, projects and settings stay on your device until you delete them or delete the app. Subscription records are kept by Apple and RevenueCat for as long as needed to provide the service and meet legal and accounting obligations. Support emails are kept only as long as needed to help you.</p>
+  <h2>6. Data retention</h2>
+  <p>Projects, saved faces and settings stay on your device until you delete them or delete the app. Temporary face signatures are discarded when the tool that made them finishes; section 2 explains how long each kind of face data is kept. If you use a free export, where offered, the number used is kept in your device's Keychain and may remain after you delete the app; it contains no personal information. Subscription records are kept by Apple and RevenueCat for as long as needed to provide the service and meet legal and accounting obligations. Support emails are kept only as long as needed to help you.</p>
 
-  <h2>6. Security</h2>
-  <p>Because editing happens on your device, your media never leaves it through the app. Data exchanged with Apple (including Apple Maps) and RevenueCat is encrypted in transit. No method of storage or transmission is completely secure, but we work to protect the limited information we handle.</p>
+  <h2>7. Security</h2>
+  <p>Because editing happens on your device, the app doesn't upload your media or face data. Saved faces are kept in a file that is encrypted while the device is locked. Data exchanged with Apple (including Apple Maps) and RevenueCat is encrypted in transit. No method of storage or transmission is completely secure, but we work to protect the limited information we handle.</p>
 
-  <h2>7. Your rights and choices</h2>
+  <h2>8. Your rights and choices</h2>
   <ul>
-    <li>You can delete projects in the app, clear the export cache in Settings, or delete the app to remove everything it stored on your device.</li>
-    <li>You can manage or cancel your subscription in iOS Settings → your name → Subscriptions.</li>
+    <li>You can delete projects and saved faces in the app, and clear exported files in Settings → Clear Cache.</li>
+    <li>Deleting the app from your iPhone or iPad removes your projects, saved faces and settings from that device. On a Mac, moving the app to the Trash may leave its files in your user Library, so delete your projects and saved faces in the app first.</li>
+    <li>Saving faces is optional. If you don't save any, “Except Me” and “Kid Shield” can't be used, but the other tools work.</li>
+    <li>You can manage or cancel your subscription in Settings → your name → Subscriptions, or from Settings → Manage Subscription in the app.</li>
     <li>Depending on where you live (for example the EU, UK or California), you may have the right to access, correct or delete personal information, or to object to its processing. To make a request, email us at the address below. Because subscription data uses an anonymous ID, we may ask for details (such as a purchase receipt) to find your records.</li>
   </ul>
 
-  <h2>8. Children</h2>
-  <p>The app is not directed at children under 13, and we don't knowingly collect personal information from children. If you believe a child has sent us personal information, contact us and we will delete it.</p>
+  <h2>9. Children</h2>
+  <p>The app is not directed at children under 13, and we don't knowingly collect personal information from children. Kid Shield is for parents and guardians: it lets you save your own child's face on your device so the app can cover it. We never receive that face, the name you type, or your child's photos. You can delete it as described in section 2. If you believe a child has sent us personal information, contact us and we will delete it.</p>
 
-  <h2>9. International users</h2>
+  <h2>10. International users</h2>
   <p>Subscription information may be processed by Apple and RevenueCat in countries other than your own, including the United States, under their own safeguards for international transfers.</p>
 
-  <h2>10. Changes to this policy</h2>
+  <h2>11. Changes to this policy</h2>
   <p>We may update this policy from time to time. When we do, we'll change the “Last updated” date above. If changes are significant, we'll let you know in the app or on this page.</p>
 
-  <h2>11. Contact us</h2>
+  <h2>12. Contact us</h2>
   <p>Questions or requests about privacy: <a href="mailto:mduzzalmia.dev@gmail.com">mduzzalmia.dev@gmail.com</a></p>
 
   <footer>
